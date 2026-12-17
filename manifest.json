@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "REC - CarePlus",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "priyanshurec.github",
+  "start_url": "/",
+  "theme_color": "#123c5e",
+  "id": "https://priyanshurec.github.io/REC-Care-Campus-Healthcare-Dispensary-Management-System-TAGLINE/",
+  "description": "REC CarePlus is a comprehensive campus healthcare and dispensary management platform developed for Rajkiya Engineering College, Mainpuri. It aims to streamline healthcare services, simplify dispensary operations, improve information accessibility, and provide an organized digital experience for students, faculty, and authorized healthcare staff. Designed with a focus on efficiency, accessibility, and reliability, REC CarePlus supports a smarter and more connected campus healthcare ecosystem."
+}
